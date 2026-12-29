@@ -1,6 +1,6 @@
 # Direct Drive Sim Rig
 
-A force feedback steering wheel and three-pedal set for sim racing, built around a hoverboard motor for about $400 CAD in parts. The wheel is direct drive, so the motor turns the steering wheel with no belt or gears between them.
+A force feedback steering wheel and three-pedal set for sim racing, built around a hoverboard motor for about $425 CAD in parts. The wheel is direct drive, so the motor turns the steering wheel with no belt or gears between them.
 
 ![Back of the wheel showing the motor mount, encoder gears and ODESC controller](media/wheel-back.jpg)
 
@@ -9,7 +9,7 @@ A force feedback steering wheel and three-pedal set for sim racing, built around
 ## Features
 
 - Direct drive force feedback from a hoverboard motor
-- 12 front buttons and paddle shifters
+- 12 front buttons on silent tactile keyboard switches, plus paddle shifters
 - Load cell brake that responds to how hard the pedal is pushed
 - Hall-effect gas and clutch
 - 3D-printed wheel, mounts and pedals
