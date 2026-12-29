@@ -65,9 +65,6 @@ One Pico reads all three pedals and appears on the PC as a USB joystick. The bra
 
 **Safety:** a direct drive motor can turn the wheel hard and without warning. Use a low power limit for the first test and keep your hands clear of the spokes. Have a quick way to cut power.
 
-## Next
-
-Lap time analysis software that shows where a driver loses time on track. Not started yet.
 
 ## Credits and licence
 
