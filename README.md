@@ -4,7 +4,7 @@ A force feedback steering wheel and three-pedal set for sim racing, built around
 
 ![Back of the wheel showing the motor mount, encoder gears and ODESC controller](media/wheel-back.jpg)
 
-**Used with:** F1 24,Assetto Corsa and AMS2
+**Used with:** F1 24, Assetto Corsa and AMS2
 
 ## Features
 
