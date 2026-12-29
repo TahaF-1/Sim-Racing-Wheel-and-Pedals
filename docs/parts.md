@@ -12,11 +12,11 @@ Prices are in CAD from my build budget. Listings and prices may have changed sin
 | Charger adapter | $8.39 | [Amazon](https://www.amazon.ca/dp/B0F8QN2MXX) |
 | Encoder | $6.79 | [Amazon](https://www.amazon.ca/dp/B0G59L9KP7) |
 | Raspberry Pi Pico H, for the buttons | $7.31 | [DigiKey](https://www.digikey.ca/en/products/detail/raspberry-pi/SC0917/16608257) |
-| Buttons | $5.49 | [Amazon](https://www.amazon.ca/dp/B0DKDWV1PL) |
+| Gazzew Boba U4 silent tactile switches, 62g, black housing (12 used for the front buttons) | $29.94 | RNDKBD |
 | Paddle shifter switches | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005008241507689.html) |
 | Magnets | $9.00 | [DigiKey](https://www.digikey.ca/en/products/detail/radial-magnets-inc/8195/555329) |
 | Linear motion rail | $11.54 | [Amazon](https://www.amazon.ca/dp/B0DC5YT77V) |
-| **Wheel total** | **$217.44** | |
+| **Wheel total** | **$241.89** | |
 
 ## Pedals and shared hardware
 
@@ -35,7 +35,7 @@ Prices are in CAD from my build budget. Listings and prices may have changed sin
 | Bolts and nuts | $23.00 | [Nut and Bolt](https://www.nutandbolt.ca/) |
 | **Pedals total** | **$182.23** | |
 
-**Total: $399.67**, not counting filament or the PC.
+**Total: $424.12**, not counting filament or the PC.
 
 ## Bolts
 
