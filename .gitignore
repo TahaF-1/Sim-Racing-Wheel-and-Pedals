@@ -1,0 +1,22 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# CircuitPython files that hold device details or passwords
+boot_out.txt
+settings.toml
+secrets.py
+
+# CAD backups and lock files
+OldVersions/
+*.lck
+~$*
+
+# FFBeast downloads: link to them, do not upload them
+ffbeast-hex/
+ffbeast-ui/
