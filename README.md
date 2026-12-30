@@ -2,7 +2,7 @@
 
 A force feedback steering wheel and three-pedal set for sim racing, built around a hoverboard motor for about $425 CAD in parts. The wheel is direct drive, so the motor turns the steering wheel with no belt or gears between them.
 
-![Back of the wheel showing the motor mount, encoder gears and ODESC controller](media/wheel-back.jpg)
+![The finished pedals and steering wheel on a desk in front of a monitor](media/rig.jpg)
 
 **Used with:** F1 24, Assetto Corsa and AMS2
 
@@ -33,6 +33,8 @@ flowchart LR
 ### Wheel
 
 The game sends force feedback to the ODESC, which drives the motor. An encoder tells the controller where the wheel is pointing. A separate Pico handles the buttons.
+
+![Back of the wheel showing the motor mount, encoder gears and ODESC controller](media/wheel-back.jpg)
 
 For the paddle shifters I compared two micro switches, the Omron D2F-01F and the V-153-1C25, because I wanted a deeper click.
 
